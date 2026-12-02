@@ -8,6 +8,7 @@
     <meta name="description"
         content="Conheça a Ima Joias. Semijoias banhadas a Ouro 18k e Ródio Branco e joias em Prata 925.">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,23 +21,32 @@
 <body>
 
     <!-- Header -->
-    <header class="header">
-        <div class="container header-content">
+  <header class="header">
 
+    <div class="header-content container">
+
+        <!-- LOGO -->
+        <div class="logo-container">
             <a href="#home" class="logo">
-                <img src="images/imagemLogo.png" alt="Logo Ima Joias">
+                <img class="logo" src="images/imagemLogo.png" alt="Ima Joias">
             </a>
-
-            <nav class="nav">
-                <a href="#home">Início</a>
-                <a href="#collections">Coleções</a>
-                <a href="#bath">O banho Ima</a>
-                <a href="#history">Nossa história</a>
-                <a href="#contact">Contato</a>
-            </nav>
-
         </div>
-    </header>
+
+        <!-- MENU -->
+        <nav class="nav">
+            <a href="#home">Início</a>
+            <a href="#collections">Peças</a>
+            <a href="#bath">O banho Ima</a>
+            <a href="#history">Nossa história</a>
+            <a href="#products">Destaques</a>
+            <a href="#care">Cuidados</a>
+            <a href="#contact">Contato</a>
+
+        </nav>
+
+    </div>
+
+</header>
 
 
     <!-- Main Banner -->
@@ -53,34 +63,28 @@
                     <span class="hero-subtitle">IMA JOIAS</span>
 
                     <h1>Detalhes que revelam a sua essência.</h1>
-
                     <p>
                         A beleza está nos detalhes. Descubra peças que valorizam
                         momentos, expressam personalidade e tornam cada ocasião
                         ainda mais especial.
                     </p>
-
                     <p class="hero-materials">
                         Ouro 18k • Ródio Branco • Prata 925
                     </p>
-
                     <p class="brand-slogan">
                         Qualidade, delicadeza e garantia em cada escolha.
                     </p>
-
                     <a href="https://imajoias.semijoias.net/" target="_blank" rel="noopener noreferrer"
                         class="btn-primary">
                         Conheça nossas peças
                     </a>
-
                 </div>
-
             </div>
         </section>
 
 
         <!-- Collections -->
-        <section class="collections section" id="collections">
+        <section class="collections" id="collections">
 
             <div class="container">
 
@@ -89,7 +93,7 @@
                     <p>Descubra peças especiais para cada momento.</p>
                 </div>
 
-                <div class="collection-grid">
+                <div class="collection-grid" id="collectionCarousel">
 
                     <div class="collection-card">
                         <img src="images/imagemBrinco.jpg" alt="Coleção de brincos">
@@ -123,8 +127,13 @@
                     </div>
 
                     <div class="collection-card">
-                        <img src="images/destaques.jpg" alt="Peças em destaque">
-                        <h3>Destaques</h3>
+                        <img src="images/imagemBracelete.jpeg" alt="Coleção de braceletes">
+                        <h3>Braceletes</h3>
+                    </div>
+
+                    <div class="collection-card">
+                        <img src="images/imagemArgola.jpeg" alt="Coleção de argolas">
+                        <h3>Argolas</h3>
                     </div>
 
                 </div>
@@ -136,18 +145,22 @@
 
         <!-- Brand Bath -->
         <section class="brand-bath section" id="bath">
-
             <div class="container brand-content">
-
                 <div class="brand-image">
                     <img src="images/imagemBanho.jpeg" alt="Detalhes das peças Ima Joias">
                 </div>
 
                 <div class="brand-text">
                     <h2>O banho Ima</h2>
-
                     <p>
-                        <!-- Add information about the brand's plating here -->
+                        Cada peça recebe um acabamento especial, pensado para
+                        valorizar sua beleza, brilho e
+                        delicadeza.<!-- Add information about the brand's plating here -->
+                    </p>
+                    <p>
+                        Trabalhamos com semijoias banhadas a Ouro 18k e
+                        Ródio Branco, além de joias em Prata 925, unindo
+                        elegância, qualidade e cuidado em cada escolha.
                     </p>
                 </div>
 
@@ -165,8 +178,17 @@
                     <h2>Nossa história</h2>
 
                     <p>
-                        <!-- Add the brand's history here -->
+                        A Ima Joias nasceu do desejo de oferecer peças que
+                        traduzem beleza, delicadeza e personalidade. Cada
+                        detalhe é pensado para encantar e valorizar momentos
+                        especiais.
                     </p>
+                    <p>
+                        Através de uma inspiração divina, surgiu o nome "Ima", pronúncia de אמא, forma carinhosa de
+                        chamar a mãe em aramaico.
+                        Era como Jesus chamava Nossa Senhora.
+                    </p>
+                    <p> Lucas 1,46</p>
                 </div>
 
                 <div class="brand-image">
@@ -191,19 +213,19 @@
                 <div class="product-grid">
 
                     <div class="product-card">
-                        <img src="images/produto1.jpg" alt="Produto em destaque 1">
+                        <img src="images/imagemDestaqueColar.jpeg" alt="Produto em destaque 1">
                     </div>
 
                     <div class="product-card">
-                        <img src="images/produto2.jpg" alt="Produto em destaque 2">
+                        <img src="images/imagemDestaqueBrinco.jpg" alt="Produto em destaque 2">
                     </div>
 
                     <div class="product-card">
-                        <img src="images/produto3.jpg" alt="Produto em destaque 3">
+                        <img src="images/imagemDestaqueAnel.jpg" alt="Produto em destaque 3">
                     </div>
 
                     <div class="product-card">
-                        <img src="images/produto4.jpg" alt="Produto em destaque 4">
+                        <img src="images/imagemDestaquePulseira.jpeg" alt="Produto em destaque 4">
                     </div>
 
                 </div>

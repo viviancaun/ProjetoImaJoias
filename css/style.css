@@ -15,10 +15,6 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     font-family: 'DM Sans', sans-serif;
     background-color: var(--color-background);
@@ -35,12 +31,11 @@ body {
     padding: 70px 0;
 }
 
-
-/* Header */
-
+/* HEADER */
 .header {
-    background-color: var(--color-white);
-    padding: 15px 0;
+    background-color: #fff;
+    padding: 25px 0;
+    border-bottom: 1px solid #eee5e2;
 }
 
 .header-content {
@@ -49,25 +44,50 @@ body {
     justify-content: space-between;
 }
 
+/* CONTAINER DA LOGO */
+
+.logo-container {
+    width: 180px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* IMAGEM DA LOGO */
+
 .logo img {
-    width: 130px;
+    width: 15vh;
+    height: auto;
+    max-width: none;
     display: block;
 }
 
+/* MENU */
 .nav {
     display: flex;
-    gap: 25px;
+    align-items: center;
+    gap: 45px;
 }
 
+/* LINKS */
 .nav a {
     text-decoration: none;
-    color: var(--color-text);
-    font-size: 14px;
-    transition: 0.3s;
+    color: #51443f;
+    font-size: 1.8vh;
+    letter-spacing: 1px;
+    position: relative;
+    padding: 8px 0;
 }
 
+
+/* EFEITO */
 .nav a:hover {
-    color: var(--color-pink-old);
+    color: #b89570;
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
 }
 
 
@@ -138,40 +158,7 @@ body {
 }
 
 
-/* Responsive Banner */
 
-@media (max-width: 768px) {
-
-    .hero {
-        padding: 35px 0;
-    }
-
-    .hero-content {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .hero-text {
-        padding: 0;
-    }
-
-    .hero-text h1 {
-        font-size: 30px;
-    }
-
-}
-
-@media (max-width: 480px) {
-
-    .hero-text h1 {
-        font-size: 27px;
-    }
-
-    .hero-text p {
-        font-size: 14px;
-    }
-
-}
 
 /* Buttons */
 
@@ -184,7 +171,6 @@ body {
     font-size: 14px;
     transition: 0.3s;
 }
-
 .btn-primary {
     background-color: var(--color-pink-old);
     color: var(--color-white);
@@ -225,36 +211,114 @@ body {
     font-size: 15px;
 }
 
-
-/* Collections */
+/* COLEÇÕES */
 
 .collections {
-    background-color: var(--color-white);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
 }
 
+.collections .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* CARROSSEL DE COLEÇÕES */
 .collection-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 10px 0 20px;
+    scrollbar-width: none;
 }
 
+.collection-grid::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARDS */
 .collection-card {
+    min-width: 240px;
+    scroll-snap-align: start;
     text-align: center;
 }
 
+/* IMAGENS */
 .collection-card img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 310px;
     object-fit: cover;
     border-radius: 8px;
+    transition: 0.3s;
 }
 
+/* EFEITO AO PASSAR O MOUSE */
+.collection-card img:hover {
+    transform: scale(1.03);
+}
+
+/* TITULOS */
 .collection-card h3 {
     margin-top: 12px;
-    font-family: 'Playfair Display', serif;
-    color: var(--color-text);
-    font-size: 20px;
+    font-weight: 500;
 }
+/* O BANHO IMA */
+.brand-bath {
+    background-color: #f3e5e7;
+    padding: 60px 0;
+}
+
+.brand-bath .brand-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+/* IMAGEM */
+.brand-bath .brand-image {
+    width: 350px;
+}
+
+.brand-bath .brand-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* TEXTO */
+.brand-bath .brand-text {
+    max-width: 420px;
+    text-align: left;
+}
+
+.brand-bath .brand-text h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+/* DETALHE DECORATIVO */
+.brand-bath .brand-text h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #b99a72;
+    margin-top: 15px;
+}
+
+/* PARÁGRAFOS */
+.brand-bath .brand-text p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
 
 
 /* Brand Sections */
@@ -273,7 +337,10 @@ body {
     gap: 50px;
 }
 
-.brand-image,
+.brand-image{
+    flex: 0 1 45%;
+    width: 100%;
+}
 .brand-text {
     flex: 1;
 }
@@ -343,41 +410,6 @@ body {
     font-size: 13px;
 }
 
-
-/* Responsive */
-
-@media (max-width: 768px) {
-
-    .header-content {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .nav {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .hero-content,
-    .brand-content {
-        flex-direction: column;
-    }
-
-    .hero-text h1 {
-        font-size: 28px;
-    }
-
-    .collection-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .product-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
 .jewelry-care {
     background-color: var(--color-background);
 }
@@ -442,7 +474,39 @@ body {
     font-size: 19px;
     font-style: italic;
 }
+/* Responsive */
 
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-content,
+    .brand-content {
+        flex-direction: column;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
 /* Responsive */
 
 @media (max-width: 768px) {
@@ -506,4 +570,63 @@ body {
         font-size: 27px;
     }
 
+}
+/* Responsive Banner */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 35px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .hero-text {
+        padding: 0;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+}
+/* RESPONSIVIDADE banho */
+@media (max-width: 768px) {
+
+    .brand-bath .brand-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .brand-bath .brand-image {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .brand-bath .brand-image img {
+        height: 380px;
+    }
+
+    .brand-bath .brand-text {
+        max-width: 100%;
+    }
+
+    .brand-bath .brand-text h2 {
+        font-size: 30px;
+    }
 }
